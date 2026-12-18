@@ -166,7 +166,7 @@
           <h3>ask claude or chatgpt</h3>
           <p>Zarp connects itself. Quit the Claude or ChatGPT app fully (right-click its icon by the clock, then Quit) and open it again. Then ask in plain words:</p>
           <p class="say">“Using Zarp, what do my notes say about photosynthesis? Give the file and page.”</p>
-          <p>You get the answer and its page, using up to 75% fewer tokens with Claude.</p>
+          <p>You get the answer and its page, using up to 75% fewer tokens with Claude. In AI apps that can show it, such as Claude Desktop, the page appears right in the chat with the quoted line marked.</p>
           <p class="small">Works with the Claude and ChatGPT desktop apps (both free to download). Using claude.ai or chatgpt.com in the browser on Windows? Press <kbd>Ctrl+Alt+Space</kbd> in the chat, pick the page, and Zarp pastes it into the message box. You press Send.</p>
         </div>
         <div class="well way">
@@ -240,16 +240,34 @@
       <div class="split">
         <div class="text">
           <h3>receipts, every time.</h3>
-          <p>Every answer comes with the file and the page, so you can open it and check. Go ahead, feel a little smug.</p>
+          <p>Every answer comes with the file, the page and the line, plus a command that opens that page. Your AI app also checks the quotes and numbers against the page. Go ahead, feel a little smug.</p>
         </div>
         <div class="well proof"><span class="readout">source</span><span class="cite">week6_pipelining.pdf, page 14</span></div>
       </div>
       <div class="split">
         <div class="text">
           <h3>it won't bluff.</h3>
-          <p>If it isn’t in your notes, Zarp says so. Your assistant doesn’t get to make something up and pin it on your lecturer.</p>
+          <p>If it isn’t in your notes, Zarp says so. Your AI is told to answer only when a page actually states it, so it doesn’t get to make something up and pin it on your lecturer.</p>
         </div>
         <div class="well proof"><span class="readout">status</span><span class="readout"><b>not in your notes</b></span></div>
+      </div>
+    </section>
+
+    <section id="new" class="new">
+      <h2>what’s new in 1.3.</h2>
+      <div class="well">
+        <ul class="needs">
+          <li><span>page receipts</span><span>Every answer names the file, the page and the line, with a command that opens that page (<code>zarp open</code>).</span></li>
+          <li><span>the page in chat</span><span>In AI apps that support MCP Apps, such as Claude Desktop, the page shows in the chat with the quoted line marked. Other apps get text.</span></li>
+          <li><span>checked quotes</span><span>Quotes and numbers are checked against the page. This is on by default.</span></li>
+          <li><span>honest coverage</span><span>Every answer says how many pages were searched and how many could not be read. Whole-document and whole-folder passes say complete: yes or no.</span></li>
+          <li><span>whole books</span><span>Long PDFs and books are searched to the last page.</span></li>
+          <li><span>the right document</span><span>Zarp finds the document you name, like a company and a year, or a lecture number. Finance filings are searched better.</span></li>
+          <li><span>quicker start</span><span>You get first answers while your first index is still building.</span></li>
+          <li><span>no repeats</span><span>The same file saved twice is shown once.</span></li>
+          <li><span>no bluffing</span><span>Your AI answers only when a page actually states it. Otherwise it says not found.</span></li>
+          <li><span>accuracy settings</span><span>Optional Strict checking and re-ranking. Both are off until you turn them on.</span></li>
+        </ul>
       </div>
     </section>
 
@@ -274,7 +292,7 @@
     <section id="install" class="split split--top">
       <div class="text">
         <h2>go on, give it a page.</h2>
-        <p>Zarp 1.0 is the first public release, and it is free. Install it, pick your folders and press Start.</p>
+        <p>Zarp 1.3 is the current release, and it is free. Install it, pick your folders and press Start.</p>
         <p class="small">Your files and index stay on your computer. When you connect an AI app, the passages it asks for are sent to that app. Zarp also sends the developer anonymous usage counts, which you can switch off in Settings. <a href="privacy.html">Privacy notice</a> and <a href="terms.html">terms</a>.</p>
         <p class="small">Free for personal and educational use. Business use needs a Zarp licence: <a href="mailto:ishaandugar@u.nus.edu">ishaandugar@u.nus.edu</a></p>
       </div>
