@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zarp</title>
-<meta name="description" content="Claude and ChatGPT read your whole PDF for every question. Zarp hands them just the page that answers, so they use up to 75% less of your limit. Free for Windows and Mac.">
+<title>Zarp: burn less. zarp more.</title>
+<meta name="description" content="Claude and ChatGPT read your whole PDF for every question. Zarp hands them just the page that answers, so Claude can use up to 75% fewer tokens. Free for Windows and Mac.">
 <link rel="canonical" href="https://ishaandugar.github.io/zarp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zarp">
 <meta property="og:title" content="Zarp: burn less. zarp more.">
-<meta property="og:description" content="Claude and ChatGPT read your whole PDF for every question. Zarp hands them just the page that answers, so they use up to 75% less of your limit. Free for Windows and Mac.">
+<meta property="og:description" content="Claude and ChatGPT read your whole PDF for every question. Zarp hands them just the page that answers, so Claude can use up to 75% fewer tokens. Free for Windows and Mac.">
 <meta property="og:url" content="https://ishaandugar.github.io/zarp/">
 <meta property="og:image" content="https://ishaandugar.github.io/zarp/og-v1.png">
 <meta property="og:image:width" content="1200">
@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -46,13 +47,11 @@
     <header class="hero">
       <div class="hero-text">
         <h1>burn less. <span class="verb">zarp</span> more.</h1>
-        <p>Claude and ChatGPT read your whole file for every question. Zarp hands them just the page that answers, so Claude can use <b class="hl">up to 75% fewer tokens</b>.</p>
-        <p>Same answers, with the page to prove it. Plus a search box for your notes that doesn’t need the exact words.</p>
+        <p>Zarp hands your AI just the page that answers, so Claude can use <b class="hl">up to 75% fewer tokens</b>.</p>
         <div class="actions">
           <a class="btn btn--primary" href="#install">get zarp, free</a>
           <a class="btn btn--secondary" href="#savings">see the savings</a>
         </div>
-        <p class="small">Free for Windows 10 and 11, and Macs with Apple Silicon. Two minutes to set up. No account needed.</p>
       </div>
 
       <figure class="well chat demo" aria-label="Demo: the same search in Ctrl+F and in Zarp, and Claude using Zarp">
@@ -64,12 +63,12 @@
           <div class="qbox"><svg aria-hidden="true"><use href="#mark"/></svg><span class="typed" data-text="what stops blood flowing backwards">what stops blood flowing backwards</span><i class="caret" aria-hidden="true"></i></div>
           <div class="lanes">
             <div class="lane lane--f">
-              <span class="lane-name">ctrl+f · one open file</span>
+              <span class="lane-name">ctrl+f, one open file</span>
               <div class="doc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="sweep"></span></div>
               <span class="verdict">0 of 0 matches</span>
             </div>
             <div class="lane lane--z">
-              <span class="lane-name">zarp · all 41 files</span>
+              <span class="lane-name">zarp, all 41 files</span>
               <div class="stack" aria-hidden="true"><span>pdf</span><span>pptx</span><span>scan</span><span>docx</span><span>pdf</span><span>xlsx</span><span>pptx</span><span>pdf</span></div>
               <div class="found">
                 <span class="cite">cardio_week3.pdf, page 12</span>
@@ -119,7 +118,7 @@
         </div>
         <button class="replay" type="button">play again</button>
       </div>
-      <p class="small">Both ways got 12 out of 12 right. One of them burned a quarter of the tokens. (A token is how AI apps count your usage.)</p>
+      <p class="small">Both ways got 12 out of 12 right, but Zarp used about a quarter of the tokens. (A token is how AI apps count your usage.)</p>
       <details class="more">
         <summary>the full breakdown</summary>
         <table class="cmp cmp--two">
@@ -225,29 +224,29 @@
         <table class="cmp marks">
           <thead><tr><th scope="col"><span class="sr">can it</span></th><th scope="col">ctrl+f</th><th scope="col">windows search / spotlight</th><th scope="col" class="z">zarp</th></tr></thead>
           <tbody>
-            <tr><th scope="row">finds it in your own words</th><td>–</td><td>–</td><td class="z">✓</td></tr>
-            <tr><th scope="row">looks in every file at once</th><td>–</td><td>✓</td><td class="z">✓</td></tr>
-            <tr><th scope="row">lands on the right page</th><td>✓</td><td>–</td><td class="z">✓</td></tr>
-            <tr><th scope="row">reads scanned pages</th><td>–</td><td>–</td><td class="z">✓</td></tr>
-            <tr><th scope="row">works with claude and chatgpt</th><td>–</td><td>–</td><td class="z">✓</td></tr>
+            <tr><th scope="row">finds it in your own words</th><td>no</td><td>no</td><td class="z">yes</td></tr>
+            <tr><th scope="row">looks in every file at once</th><td>no</td><td>yes</td><td class="z">yes</td></tr>
+            <tr><th scope="row">lands on the right page</th><td>yes</td><td>no</td><td class="z">yes</td></tr>
+            <tr><th scope="row">reads scanned pages</th><td>no</td><td>no</td><td class="z">yes</td></tr>
+            <tr><th scope="row">works with claude and chatgpt</th><td>no</td><td>no</td><td class="z">yes</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">Zarp finds pages. It doesn’t chat, browse the internet or make things up. When you want something explained, your AI does the talking.</p>
+      <p class="small">Zarp only finds pages. It doesn’t chat or browse the internet, so your AI does the explaining.</p>
     </section>
 
     <section class="moments" aria-label="What it does">
       <div class="split">
         <div class="text">
           <h3>receipts, every time.</h3>
-          <p>Every answer comes with the file, the page and the line, plus a command that opens that page. Your AI app also checks the quotes and numbers against the page. Go ahead, feel a little smug.</p>
+          <p>Every answer comes with the file, the page and the line, plus a command that opens that page. Your AI app also checks the quotes and numbers against the page.</p>
         </div>
         <div class="well proof"><span class="readout">source</span><span class="cite">week6_pipelining.pdf, page 14</span></div>
       </div>
       <div class="split">
         <div class="text">
-          <h3>it won't bluff.</h3>
-          <p>If it isn’t in your notes, Zarp says so. Your AI is told to answer only when a page actually states it, so it doesn’t get to make something up and pin it on your lecturer.</p>
+          <h3>it won’t bluff.</h3>
+          <p>If it isn’t in your notes, Zarp says so. Your AI is told to answer only when a page states it, so it can’t invent something and credit your lecturer.</p>
         </div>
         <div class="well proof"><span class="readout">status</span><span class="readout"><b>not in your notes</b></span></div>
       </div>
@@ -260,12 +259,12 @@
           <li><span>page receipts</span><span>Every answer names the file, the page and the line, with a command that opens that page (<code>zarp open</code>).</span></li>
           <li><span>the page in chat</span><span>In AI apps that support MCP Apps, such as Claude Desktop, the page shows in the chat with the quoted line marked. Other apps get text.</span></li>
           <li><span>checked quotes</span><span>Quotes and numbers are checked against the page. This is on by default.</span></li>
-          <li><span>honest coverage</span><span>Every answer says how many pages were searched and how many could not be read. Whole-document and whole-folder passes say complete: yes or no.</span></li>
+          <li><span>coverage</span><span>Every answer says how many pages were searched and how many could not be read. Whole-document and whole-folder passes say complete: yes or no.</span></li>
           <li><span>whole books</span><span>Long PDFs and books are searched to the last page.</span></li>
           <li><span>the right document</span><span>Zarp finds the document you name, like a company and a year, or a lecture number. Finance filings are searched better.</span></li>
           <li><span>quicker start</span><span>You get first answers while your first index is still building.</span></li>
           <li><span>no repeats</span><span>The same file saved twice is shown once.</span></li>
-          <li><span>no bluffing</span><span>Your AI answers only when a page actually states it. Otherwise it says not found.</span></li>
+          <li><span>no bluffing</span><span>Your AI answers only when a page states it. Otherwise it says not found.</span></li>
           <li><span>accuracy settings</span><span>Optional Strict checking and re-ranking. Both are off until you turn them on.</span></li>
         </ul>
       </div>
